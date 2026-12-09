@@ -15,9 +15,9 @@ if (!root) {
 
 createRoot(root).render(
   <React.StrictMode>
-    <TonConnectUIProvider
-      manifestUrl="https://hydra-mining-on.vercel.app/tonconnect-manifest.json"
-    >
+ <TonConnectUIProvider
+  manifestUrl="https://hydra-miner.vercel.app/tonconnect-manifest.json"
+>
       <App />
     </TonConnectUIProvider>
   </React.StrictMode>
